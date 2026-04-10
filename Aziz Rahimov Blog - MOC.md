@@ -1,6 +1,6 @@
 # Aziz Rahimov Blog - Map of Content
 
-**Telegram channel archive** from @azizrakhimov_blog, exported 2026-04-06. Posts span March 2020 to early 2026. Written primarily in Uzbek. Covers personal development, business, Islam, education, relationships, and life philosophy.
+**@azizrakhimov_blog Telegram kanalining arxivi**, 2026-04-06 sanasida eksport qilingan. Postlar 2020-yilning mart oyidan 2026-yilning boshigacha bo'lgan davrni qamrab oladi. Asosan o'zbek tilida yozilgan. Shaxsiy rivojlanish, biznes, islom, ta'lim, munosabatlar va hayot falsafasiga oid mavzularni yoritadi.
 
 ---
 
