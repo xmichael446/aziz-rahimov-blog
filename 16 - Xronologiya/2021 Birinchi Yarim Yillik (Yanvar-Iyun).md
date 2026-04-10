@@ -1,6 +1,6 @@
 # 2021 Birinchi Yarim Yillik (Yanvar-Iyun)
 
-2021-yilning birinchi olti oyi. [[Kundalik Yozish]], [[Oila va Nikoh|nikoh mezonlari]], [[biznes|MVP]], va blog yilligiga bag'ishlangan postlar.
+2021-yilning birinchi olti oyi. [[Kundalik Yozish]], [[Oila va Nikoh|nikoh mezonlari]], [[Biznesni Boshlash|MVP]], va blog yilligiga bag'ishlangan postlar.
 
 ---
 

@@ -1,6 +1,6 @@
 # 2021 Ikkinchi Yarim Yillik (Iyul-Dekabr)
 
-2021-yilning ikkinchi yarmi. Yangi loyihalar, chuqur [[tafakkur]], [[Biznes va Tadbirkorlik]] va shaxsiy [[Shaxsiy Rivojlanish]] mavzulari.
+2021-yilning ikkinchi yarmi. Yangi loyihalar, chuqur [[Tafakkur va Psixologiya|tafakkur]], [[Biznes va Tadbirkorlik]] va [[Shaxsiy Rivojlanish]] mavzulari.
 
 ---
 

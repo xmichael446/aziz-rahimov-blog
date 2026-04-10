@@ -1,6 +1,6 @@
 # 2020 Kuz-Qish (Avgust-Dekabr)
 
-2020-yilning ikkinchi yarmi. [[Biznes va Tadbirkorlik]], [[Ta'lim va O'rganish]], inqiroz va [[rivojlanish]] mavzulari kengayadi. Yil oxirida 20 ta kitob o'qildi.
+2020-yilning ikkinchi yarmi. [[Biznes va Tadbirkorlik]], [[Ta'lim va O'rganish]], inqiroz va [[Shaxsiy Rivojlanish|rivojlanish]] mavzulari kengayadi. Yil oxirida 20 ta kitob o'qildi.
 
 ---
 

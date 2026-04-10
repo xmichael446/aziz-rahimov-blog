@@ -13,7 +13,7 @@ tags:
 - **Post 602**: Ramazonga xush kelibsiz — ma'naviy ish boshlanadi
 - **Post 603**: "Kichkina kurashlar" — har kungi mayda kurashlar hayotni shakllantiradi
 - **Post 604**: "Ish tanlash" — eshik ilgagidagi chumchuq, to'g'ri joyda bo'lish muhim
-- **Post 605**: Daraxtlar orasida yurish — 40 soniya stressni kamaytiradi; qarang: [[Sogliq va Tanaga G'amxo'rlik|sog'liq]]
+- **Post 605**: Daraxtlar orasida yurish — 40 soniya stressni kamaytiradi; qarang: [[Sog'liq va Salomatlik|sog'liq]]
 - **Post 607**: "Tajriba bu yillar emas" — tajriba yillarga teng emas
 - **Post 611**: Bilim — tugamaydigan resurs; qarang: [[Ta'lim va O'rganish]]
 - **Post 612**: [[Vaqt Boshqaruvi|Vaqt konvertatsiyasi]] — vaqt sarflanmaydi, konvertatsiya qilinadi
@@ -25,7 +25,7 @@ tags:
 
 - **Post 624**: [[Limbik Kapitalizm]] — limbik tizimdan foydalanuvchi dofamin iqtisodiyoti
 - **Post 625**: "Ovora bo'lib qolamiz" — chalg'ish bizni maqsadimizdan ayiradi
-- **Post 627**: Kuchli jamoa + qiyin muammolar = eng zavqli ish; qarang: [[Karera va Ish|Jamoa va Liderlik]]
+- **Post 627**: Kuchli jamoa + qiyin muammolar = eng zavqli ish; qarang: [[Karera va Ish|jamoa va liderlik]]
 - **Post 628**: O'zingizning rivojlanmasligingiz atrofdagilarga zarar yetkazadi; qarang: [[Shaxsiy Rivojlanish]]
 - **Post 630**: "Chiroyli tinglash" — chiroyli tinglash yaxshi gapirishdan ustunroq
 - **Post 634**: Hozirgi vaziyatingiz haqida o'qing; qarang: [[Kitob O'qish Falsafasi]]

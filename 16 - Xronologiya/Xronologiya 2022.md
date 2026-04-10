@@ -12,7 +12,7 @@ tags:
 
 - **Post 421** (28-dekabr): "Birinchi o'nta" — dastlabki 10 ta mijoz eng muhim bosqich
 - **Post 422** (29-dekabr): Yangi yil tarixi — Julian kalendari, Papa Gregoriy, dekabr 9-oy bo'lgan
-- Turli postlar: yozish sifati, [[Shaxsiy Rivojlanish|shaxsiy rivojlanish]], [[Jamoa va Liderlik|jamoa qurish]], xodim yollash
+- Turli postlar: yozish sifati, [[Shaxsiy Rivojlanish|shaxsiy rivojlanish]], [[Karera va Ish|jamoa qurish]], xodim yollash
 
 ---
 
