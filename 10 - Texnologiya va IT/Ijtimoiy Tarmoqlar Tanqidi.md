@@ -38,7 +38,7 @@ Kontent narkomanligi — zamonaviy chekish. Lekin undan qutilishning amaliy yo'l
 ## Televizor
 
 - TV — sof isrof. YouTube ham — agar audio-only rejimda (NewPipe) ishlatmasangiz (Post 34)
-- "10 yil oldin TV ko'rmaslik 'vaqtim yo'q' degani edi. Bugun esa 'pulimni isrof qilmayman' deganidir" — Aziz
+- "10 yil oldin TV ko'rmaslik 'vaqtim yo'q' degani edi. Bugun esa 'pulimni isrof qilmayman' deganidir" — Aziz aka
 
 ## Foydali Ilovalar Ro'yxati
 

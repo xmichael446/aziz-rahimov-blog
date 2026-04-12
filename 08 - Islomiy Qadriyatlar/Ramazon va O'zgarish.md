@@ -12,7 +12,7 @@ Postlar 17, 263, 602, 603 dan.
 - "Hamma o'zgarishlar Ramazondan boshlanadi" (Post 263)
 - Ramazon — odat shakllantirish uchun 30 kunlik katalizator
 - Ro'za tutish davrida nafs va ego bosiladi — xarakter yana yuzaga chiqadi
-- Aziz 2018 yilgi Ramazondan boshlab har kuni bir kun qoldirmay yoza boshladi — bugungacha to'xtamagan
+- Aziz aka 2018 yilgi Ramazondan boshlab har kuni bir kun qoldirmay yoza boshladi — bugungacha to'xtamagan
 - Kundalik rejalashtirish va kuzatuv tartib-qoidalari Ramazonda boshlangan
 
 ## Ramazon Uchun Lifehacklar (Post 17)

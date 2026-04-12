@@ -11,7 +11,7 @@ tags:
 
 ## Kundalik Yozish
 
-[[Kundalik Yozish]] — Aziz 2020 yilda 1700 dan ortiq yozuv yozgan. U ishlatadigan bo'limlar:
+[[Kundalik Yozish]] — Aziz aka 2020 yilda 1700 dan ortiq yozuv yozgan. U ishlatadigan bo'limlar:
 - Hayotiy ideallar
 - Xatolar
 - Boshqalardan olingan maslahatlar

@@ -20,7 +20,7 @@ tags:
 - Agar vazifani topshirish o'z soatlik stavkangizdan arzonga tushsa — topshiring (Post 106)
 - "O'zi bir marta yashaymiz-ku" — isrofgarchilik uchun haqiqiy bahona emas
 
-## Azizning Shaxsiy Maqsadi
+## Aziz akaning Shaxsiy Maqsadi
 - Maqsad qilib qo'ygan: oyiga 16,000 dollar = 1 soat 100 dollar (Post 152)
 - Shu anglashdan so'ng: keraksiz safarlarni kesgan, foydasiz kanallarni olib tashlagan, sport paytida podkast tinglagan
 - Savol: "Agar boshqalar sizning vaqtingizni qadrlashini kutsangiz, nega o'zingiz uni qadrlamaysiz?"

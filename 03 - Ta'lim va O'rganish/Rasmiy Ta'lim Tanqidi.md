@@ -16,7 +16,7 @@ Umumiy kontekst: [[Ta'lim va O'rganish]] · [[Merit Maktabi]]
 ## Universitetlar haqida
 
 - Shveytsariyada atigi ~20 ta universitet bor, ammo u dunyoning eng rivojlangan mamlakatlari qatorida. Ta'lim tizimi ustoz-shogird asosida qurilgan (Post 76)
-- Aziz faqat rasmiy universitet orqali jiddiy bo'lgan biror kishini bilmaydi
+- Aziz aka faqat rasmiy universitet orqali jiddiy bo'lgan biror kishini bilmaydi
 - Universitetlar — daftarga ko'chirish joyi emas, balki mustaqil o'rganishni o'rganadigan joy (Post 246)
 - Agar imkon bo'lsa, chet elda o'qish dunyoqarashni kengaytiradi. Imkon bo'lmasa, bepul ta'lim taklif etuvchi mamlakatlar: Germaniya, Avstriya, Yaponiya, Xitoy, Chexiya (Post 235)
 

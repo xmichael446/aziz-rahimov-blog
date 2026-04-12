@@ -6,7 +6,7 @@ tags:
 
 # Kundalik Yozish
 
-Azizning eng o'zgartiruvchi odatlaridan biri.
+Aziz akaning eng o'zgartiruvchi odatlaridan biri.
 
 ## 2020 Yil Statistikasi (Post 176)
 - 2020 yilda 1,700 ta eslatma yozilgan (kuniga 3–4 sahifa)

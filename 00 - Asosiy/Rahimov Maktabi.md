@@ -19,7 +19,7 @@ Qarang: [[Merit Maktabi]] | [[Merit Ta'lim Markazi]] | [[Aziz Rahimov - Biografi
 | Sana | Voqea |
 |------|-------|
 | ~2020 | Merit School ochilishi |
-| 2023 mart | Aziz Merit School'dan chiqdi |
+| 2023 mart | Aziz aka Merit School'dan chiqdi |
 | 2023 aprel | Rahimov School yangi jamoa bilan boshlandi |
 
 ---
@@ -70,5 +70,5 @@ Ko'pchilik ota-onalar **rus tilidagi maktablarni** afzal ko'radi, sabablari:
 ## Bog'liq Mavzular
 
 - [[Merit Ta'lim Markazi]] — oldingi bosqich
-- [[Aziz Rahimov - Biografiya]] — Azizning to'liq yo'li
+- [[Aziz Rahimov - Biografiya]] — Aziz akaning to'liq yo'li
 - [[Ta'lim va O'rganish]] — ta'lim falsafasi

@@ -14,7 +14,7 @@ O'zingizni hech qachon tayyor his qilmaysiz — shuning uchun tayyor bo'lmay tur
 ## Misollar
 - Richard Branson: birinchi kompaniyasini aeroport terminalida boshlagan — o'zi uchuvchi emas edi, chiptalarni chop etib, 29 dollardan sotgan
 - Elon Musk, Steve Jobs, Mark Zuckerberg — barchasi tarjimai hollarida tayyor bo'lmasdan boshlashgan
-- Azizning o'zi: ingliz tilini Intermediate darajasidan o'qitishni boshlagan — faqat 1 ta o'quvchisi bor edi, 1 xonali markaz ochgan
+- Aziz akaning o'zi: ingliz tilini Intermediate darajasidan o'qitishni boshlagan — faqat 1 ta o'quvchisi bor edi, 1 xonali markaz ochgan
 - Blogni ham hech nimani bilmasdan boshlagan — shunchaki kitoblardan parchalar ko'chirib qo'yardi
 
 ## Amaliy Maslahatlar

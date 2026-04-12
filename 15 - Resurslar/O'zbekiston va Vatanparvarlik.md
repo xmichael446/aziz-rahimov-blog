@@ -26,7 +26,7 @@ tags:
 - Bularning barchasi mahalliy muammolarni katta miqyosda hal qildi
 
 ## Yumshoq Avlod — Post 90
-- 5–6 yoshida Aziz va akasi Toshkent bo'ylab tunning soat 3 larida yolg'iz tramvayga chiqishgan
+- 5–6 yoshida Aziz aka va akasi Toshkent bo'ylab tunning soat 3 larida yolg'iz tramvayga chiqishgan
 - Bugungi ota-onalar 7-sinf o'quvchilarini maktabga yetaklab borishadi
 - "Toshkentni xavfliroq qilgan kim — oldingi avlodmi yoki bizmi?"
 

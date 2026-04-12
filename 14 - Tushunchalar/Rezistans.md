@@ -6,7 +6,7 @@ tags:
 
 # Rezistans
 
-Steven Pressfield'ning "The War of Art" (San'at urushi) kitobidan — Azizning asosiy tushunchalaridan biri:
+Steven Pressfield'ning "The War of Art" (San'at urushi) kitobidan — Aziz akaning asosiy tushunchalaridan biri:
 
 - Har bir insonning ichida foydali ishga qarshi kurashuvchi ichki kuch (rezistans) mavjud. Uning nomlari: qarshilik, shayton, nafs (Post 15 atrofida)
 - "U ko'zga ko'rinmaydi, ushlab bo'lmaydi, faqat his qilish mumkin"
@@ -23,10 +23,10 @@ Steven Pressfield'ning "The War of Art" (San'at urushi) kitobidan — Azizning a
 - O'zingizni 21 kun majbur qiling — shundan keyin harakatlanish sizni o'zi olib ketadi (Post 116)
 - [[Tayyor Bo'lishdan Avval Boshlash]] — o'zingizni tayyor his qilishdan oldin boshlang. Hech qachon tayyor bo'lmaysiz
 - To'g'ri yo'l uchun motivatsiya qidirish o'rniga, noto'g'ri tanlovni olib tashlang (Post 142)
-- Azizdan P.S.: "Keyingi postimda unga qarshi kurash yo'llarini (amal qilib bo'lgach) ulashaman"
+- Aziz akadan P.S.: "Keyingi postimda unga qarshi kurash yo'llarini (amal qilib bo'lgach) ulashaman"
 
 ## Kitob
-Steven Pressfield "The War of Art" (San'at urushi) — Aziz tomonidan 9/10 baholangan. Ichki qarshilikni yengish haqida juda oson o'qiladigan kitob.
+Steven Pressfield "The War of Art" (San'at urushi) — Aziz aka tomonidan 9/10 baholangan. Ichki qarshilikni yengish haqida juda oson o'qiladigan kitob.
 
 ---
 

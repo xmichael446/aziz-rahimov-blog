@@ -35,7 +35,7 @@ Yo'naltirilgan hasad intilishga aylanadi. G'iybat esa qaytarilmas ruhiy ifloslan
 
 Post 58, 183 dan:
 - Tug'ilgan kun — eng foydasiz bayram. Haqiqiy qurbonlik onasiniki edi
-- Aziz ~10 yildan beri tug'ilgan kunini nishonlamaydi
+- Aziz aka ~10 yildan beri tug'ilgan kunini nishonlamaydi
 - Uning haqiqiy "tug'ilgan kunlari": namozni boshlagan kun, kasbini topgan kun, Qur'onni tugatib o'qigan kun
 
 Muhim bosqichlarni tug'ilgan sanaga emas, o'sishga bog'lab qayta belgilash.

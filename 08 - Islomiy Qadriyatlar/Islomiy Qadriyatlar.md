@@ -5,7 +5,7 @@ tags:
 
 # Islomiy Qadriyatlar
 
-Aziz postlari davomida o'rilib kelgan islomiy ta'limotlar. Bu eslatma markaziy bog'lamdir; batafsil mazmun quyidagi bolalar eslatmalarda joylashgan.
+Aziz akaning postlari davomida o'rilib kelgan islomiy ta'limotlar. Bu eslatma markaziy bog'lamdir; batafsil mazmun quyidagi bolalar eslatmalarda joylashgan.
 
 ## Mavzular bo'yicha bo'limlar
 

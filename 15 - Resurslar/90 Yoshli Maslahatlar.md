@@ -6,7 +6,7 @@ tags:
 
 # 90 Yoshli Odamdan Maslahatlar
 
-Post 204-205 dan olingan ro'yxat. Aziz bu ro'yxatni 2017-yilda saqlab qo'ygan va 3 yildan ko'proq vaqt davomida unga qaytib kelib turgan.
+Post 204-205 dan olingan ro'yxat. Aziz aka bu ro'yxatni 2017-yilda saqlab qo'ygan va 3 yildan ko'proq vaqt davomida unga qaytib kelib turgan.
 
 ## Ro'yxatdan Asosiy Maslahatlar
 

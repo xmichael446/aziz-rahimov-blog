@@ -36,7 +36,7 @@ tags:
 5. Dadillashasiz — YouTube, TikTok
 6. Endi boshqalarni emas, o'zingizni o'zgartirish uchun yozasiz
 
-## Azizning Blog Tarixi
+## Aziz akaning Blog Tarixi
 - Yangiliklar/iqtiboslardan boshlagan → kitob xulosalari → shaxsiy saboqlar → uzun postlar (Post 250)
 - Qisqa va qiziqarli yozishning lazzatini kashf etgan
 - Tavsiya qilishni to'xtatgan (o'quvchilar buni yoqtirmaydi)

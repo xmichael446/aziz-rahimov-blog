@@ -12,7 +12,7 @@ Qarang: [[Hayotiy Prinsiplar]] | [[Strategik Prinsiplar]] | [[Intizom]] | [[Tafa
 
 ---
 
-## Azizning Shaxsiy Qoidalari — Post 68
+## Aziz akaning Shaxsiy Qoidalari — Post 68
 
 Aziz Rahimov qat'iy amal qiladigan qoidalar:
 

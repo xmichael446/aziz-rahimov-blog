@@ -15,7 +15,7 @@ Tegishli ota nota: [[Sog'liq va Salomatlik]]
 
 - Arthur de Vany — amerikalik iqtisodchi, 82 yoshda, aksariyat yoshlardan baquvvat
 - Tim Ferriss uning uzoq umr sirini so'radi: "Men juda och qolganda yeyman. To'yib ovqatlanmayman"
-- Aziz sinab ko'rdi: faqat juda och qolganda yedi; har kuni 2 soat unumdorlik ortdi
+- Aziz aka sinab ko'rdi: faqat juda och qolganda yedi; har kuni 2 soat unumdorlik ortdi
 - Xulosa: Faqat haqiqatan och qolganda ye. Qorningni yarim to'q qol
 
 ## Nafas Olish — Post 92

@@ -64,7 +64,7 @@ Misol: Diet qilmoqchisiz? Uyda noto'g'ri ovqat yo'q qilsangiz, to'g'ri ovqatlani
 ### To'xtatish Ro'yxati — Post 617
 Ko'pchilik "Yana nima qilishim kerak?" deb so'raydi.
 
-Aziz savoli: **"Nima qilishni TO'XTATISHIM kerak?"**
+Aziz akaning savoli: **"Nima qilishni TO'XTATISHIM kerak?"**
 
 - Ortiqcha majburiyatlarni tashlang
 - Mahsulotli bo'lmaydigan odatlarni biling

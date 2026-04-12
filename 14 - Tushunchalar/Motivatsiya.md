@@ -6,7 +6,7 @@ tags:
 
 # Motivatsiya
 
-Azizning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'diradi, teskarisi emas.
+Aziz akaning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'diradi, teskarisi emas.
 
 ## Motivatsiya Mifi
 - "Eng kuchli motivatsiya ham ikki haftadan ortiq davom etmaydi" (Post 116)
@@ -31,10 +31,10 @@ Azizning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'dira
 - Juda muvaffaqiyatli odamlar (Zuckerberg, Musk) aslida ilhomlantirmaydi — ularning iqtidori millionda bitta (Post 85)
 - Eng yaxshi ilhom: favqulodda natijalarga erishgan oddiy odamlar (Rosa Blumkin, Roman Aranin) — qarang [[Ilhomlantirivchi Hikoyalar]]
 - Hech qanday tashqi motivator uzoq muddat ishlamaydi. "O'zingiz qaror qilmaguningizcha, sizni tashqaridan hech kim motivatsiya bera olmaydi" (Post 157)
-- "Mening maqsadim: sizni har kuni biroz aqlliroq qilish" — Aziz (Post 157)
+- "Mening maqsadim: sizni har kuni biroz aqlliroq qilish" — Aziz aka (Post 157)
 
 ## Kitob
-Jeff Heydenning "The Motivation Myth" ("Motivatsiya Mifi") — Aziz tomonidan tavsiya etilgan (Post 116)
+Jeff Heydenning "The Motivation Myth" ("Motivatsiya Mifi") — Aziz aka tomonidan tavsiya etilgan (Post 116)
 
 ---
 

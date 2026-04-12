@@ -57,7 +57,7 @@ Batafsil: [[Texnologiya va IT]]
 
 ## Shogird Tizimi (Posts 197, 230)
 
-Aziz shaxsiy shogirdlar yollagan — ularni tizimlashtirish, muammolarni yechish va biznes jarayonlarda o'rgatgan.
+Aziz aka shaxsiy shogirdlar yollagan — ularni tizimlashtirish, muammolarni yechish va biznes jarayonlarda o'rgatgan.
 
 **Talablar:**
 - Ingliz yoki rus tili

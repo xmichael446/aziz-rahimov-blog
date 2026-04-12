@@ -20,7 +20,7 @@ Qarang: [[Ijtimoiy Munosabatlar]] | [[Muloqot San'ati]] | [[Shaxsiy Rivojlanish]
 
 ## Sakkiz Metr Qoidasi — Post 643
 
-Azizning kuzatishiga ko'ra, inson atrofidagi odamlar uning samaradorligiga bevosita ta'sir qiladi:
+Aziz akaning kuzatishiga ko'ra, inson atrofidagi odamlar uning samaradorligiga bevosita ta'sir qiladi:
 
 - Samarali odam yaqinida: **+15%** mahsuldorlik
 - Zaharli odam yaqinida: **−30%** mahsuldorlik
@@ -49,14 +49,14 @@ Ular sizning energiyangizni so'rib oladi va oldinga borishingizga xalaqit beradi
 
 - "Fikringizga qo'shilmayman" — hayotdagi eng katta saboqlar kelgan joy
 - Har xil fikrlaydigan odamlar bilan vaqt o'tkazing
-- Aziz xristianlar, ateistlar bilan ishladi va teologiyani chuqurroq tushundi
+- Aziz aka xristianlar, ateistlar bilan ishladi va teologiyani chuqurroq tushundi
 - Turlicha fikrlovchilardan qochmang — birinchi bahsda yutqazasiz, lekin bilim qozonasiz
 
 ---
 
 ## Odam Tanlash: G'oyaga Qarab — Post 220
 
-Aziz quyidagi mezonlar bo'yicha **tanlamaydi**:
+Aziz aka quyidagi mezonlar bo'yicha **tanlamaydi**:
 
 - Tug'ilgan joy
 - Millat
@@ -65,11 +65,11 @@ Aziz quyidagi mezonlar bo'yicha **tanlamaydi**:
 - Din
 - Boylik
 
-Aziz quyidagi mezon bo'yicha **tanlaydi**:
+Aziz aka quyidagi mezon bo'yicha **tanlaydi**:
 
 - **G'oyalar** — chuqur, dalilga asoslangan fikrlar uning vaqtini oladi
 
-Aziz quyidagilardan **qochadi**:
+Aziz aka quyidagilardan **qochadi**:
 
 - Sayoz va o'ylamasdan gapiruvchilar
 - Nafrat tarqatuvchilar

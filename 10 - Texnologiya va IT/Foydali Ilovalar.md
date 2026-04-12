@@ -28,7 +28,7 @@ Aziz Rahimov tavsiya etgan ilovalar va Telegram kanallari. Umumiy ko'rinish uchu
 - **@temurbek_adhamov** — Temur Adhamov (Najot ta'lim)
 - **@AkmalNasridinov** — Savdo bo'yicha mutaxassis
 - **@nizamoff** — Odil (dasturchi, motivatsiya)
-- **@azizrakhimov_mini** — Azizning mini kanali
+- **@azizrakhimov_mini** — Aziz akaning mini kanali
 
 ---
 

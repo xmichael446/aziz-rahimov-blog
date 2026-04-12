@@ -13,7 +13,7 @@ Bolalar bilan munosabat va muloqot haqida Aziz Rahimovning qarashlari. Umumiy ko
 - Bolalar bilan ko'p va uzoq gaplashing. Ularni jiddiy qabul qiling. Kamsitib gapirmang (Post 244)
 - Bolaligingizda sizni shakllantirgna kattalarni eslab ko'ring — ular sizni jiddiy qabul qilgan, hurmat ko'rsatgan (Post 63)
 - Kimningdir farzandiga ishonchli do'st bo'ling — kichik mehribonlik umr bo'yi ulkan ta'sir ko'rsatishi mumkin
-- Aziz har shanba barcha yosh talabalarni yig'ib, suhbat o'tkazadi (Post 244)
+- Aziz aka har shanba barcha yosh talabalarni yig'ib, suhbat o'tkazadi (Post 244)
 
 ## O'g'ilmi Qizmi?
 
