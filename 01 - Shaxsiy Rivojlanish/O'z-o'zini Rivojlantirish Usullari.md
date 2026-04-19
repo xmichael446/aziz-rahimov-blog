@@ -43,6 +43,10 @@ Har kuni o'zingiz bilan yolg'iz qoling. Hech narsa qilmaslik san'atini egallang 
 
 O'zingizni 21 kun majbur qiling — [[Motivatsiya]] natijadan kelib chiqadi, boshqa yo'l bilan emas (Post 116). Avval odat shakllanadi; his-tuyg'u keyin keladi. Motivatsiya afsonasi haqida [[O'sish Tamoyillari]]ga ham qarang.
 
+## Reja-Fakt — Kundalik O'z-o'zini Hisob-Kitob
+
+[[Reja-Fakt Usuli]] — ertalab "Nima qilmoqchiman?" + kechqurun "Nimalar qildim?" + bajarilmaganning sabablari (2026-yil 16-aprel posti). Seneka va Hazrati Umar (r.a) dan kelgan, biznesda "reja-fakt" deyiluvchi tizim. Yangi vositalar (kitob, video, SI) emas — ming yillik donolik ulgurish muammosini yechadi.
+
 ---
 
-Aloqador: [[Shaxsiy Rivojlanish]] | [[O'sish Tamoyillari]] | [[Tafakkur Sifati]] | [[Kundalik Yozish]] | [[Motivatsiya]] | [[Kitob Tavsiyanomalar]]
+Aloqador: [[Shaxsiy Rivojlanish]] | [[O'sish Tamoyillari]] | [[Tafakkur Sifati]] | [[Kundalik Yozish]] | [[Reja-Fakt Usuli]] | [[Motivatsiya]] | [[Kitob Tavsiyanomalar]]

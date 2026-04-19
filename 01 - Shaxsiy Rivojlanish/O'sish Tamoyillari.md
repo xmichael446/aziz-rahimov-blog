@@ -25,6 +25,10 @@ Shaxsiy rivojlanish ixtiyoriy narsa emas — sizning rivojlanmaganligingiz atrof
 
 Eng kuchli [[Motivatsiya]] ham ikki haftadan ortiq davom etmaydi. **Harakat motivatsiyani tug'diradi, teskarisi emas** (Post 116, 157). Boshlashdan oldin motivatsiyani his qilishni kutish — tuzoq.
 
+## Xohish — Motivatsiyadan Chuqur
+
+"Natijaga qobiliyat yetmasligi to'siq emas. Xohish yetmasligi asosiy to'siq bo'ladi" (2026-yil 17-aprel). Motivatsiya harakatdan tug'ilsa, **xohish** harakatni boshlatuvchi birlamchi kuch. Makarenko, Suxomlinskiy va fizik Devid Doytch shunga dalil. Xohish atrofdagilardan yuqadi — Rene Jirar buni Mimesis deb atagan. Batafsil: [[Xohish va Mimesis]].
+
 ## "Meni Shundayligimcha Qabul Qil" Tanqidi
 
 "Meni shundayligimcha qabul qil" — bo'sh ibora. Haqiqiy do'stlar sizni o'sishga undaydi (Post 131). Bu iborani ishlatish ko'pincha zarur o'zgarishga qarshi himoya vositasi bo'ladi.
@@ -35,4 +39,4 @@ O'zingizni "o'rtachadan past" deb qabul qiling — o'qituvchilarning 94% o'zlari
 
 ---
 
-Aloqador: [[Shaxsiy Rivojlanish]] | [[O'z-o'zini Rivojlantirish Usullari]] | [[Tafakkur Sifati]] | [[Intizom]] | [[Motivatsiya]] | [[Rezistans]]
+Aloqador: [[Shaxsiy Rivojlanish]] | [[O'z-o'zini Rivojlantirish Usullari]] | [[Tafakkur Sifati]] | [[Intizom]] | [[Motivatsiya]] | [[Rezistans]] | [[Xohish va Mimesis]]

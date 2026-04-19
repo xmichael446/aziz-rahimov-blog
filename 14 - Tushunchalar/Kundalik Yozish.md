@@ -45,8 +45,15 @@ Aziz akaning eng o'zgartiruvchi odatlaridan biri.
 - Kundalik bajarilgan vazifalarni yozib bor — bu hayotni ongli yashashga aylantiradi
 - "Nega X ni qilmadim?" "Nega bu fikrlar qaytib kelaveradi?" — har bir harakat ongli bo'ladi
 
+## Reja-Fakt Usuli (2026-yil 16-aprel)
+- Ertalab: "Nima qilmoqchiman?" — reja
+- Kechqurun: "Nimalar qildim?" — fakt
+- Bajarilmagan ishlarning sabablarini tahlil qiling
+- Seneka va Hazrati Umar (r.a) dan kelgan, biznesda "reja-fakt" deb ataluvchi tizim
+- Batafsil: [[Reja-Fakt Usuli]]
+
 ---
 
-Bog'liq: [[Shaxsiy Rivojlanish]] | [[Amaliy Maslahatlar va Vositalar]] | [[Yozish va Blogging]] | [[Ramazon va O'zgarish]]
+Bog'liq: [[Shaxsiy Rivojlanish]] | [[Amaliy Maslahatlar va Vositalar]] | [[Yozish va Blogging]] | [[Ramazon va O'zgarish]] | [[Reja-Fakt Usuli]]
 
 Tags:   

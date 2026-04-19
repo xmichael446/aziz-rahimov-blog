@@ -18,6 +18,15 @@ Umumiy kontekst: [[Ta'lim va O'rganish]] · [[Shaxsiy Rivojlanish]]
 - "O'zim ingliz tilini o'rgana olamanmi? Ha." — marketing, biznes, IT ham o'rgatilishi mumkin. Muammo axborot emas — **intizom** (Post 165)
 - "Menga hech kim o'rgatmagan" — bu bahona emas. Faqat siz o'zingizni o'rgata olasiz (Post 246)
 
+## Xohish — intizomdan ham chuqur ildiz (2026-yil 17-aprel)
+
+- "Natijaga qobiliyat yetmasligi to'siq emas. Xohish yetmasligi asosiy to'siq bo'ladi"
+- Fizik Devid Doytch: "Matematikani hamma o'qiy oladi. Yetarlicha qiziqsa, xohlasa bo'ldi" ([YouTube](https://www.youtube.com/watch?t=1325&v=0xA5uzB6jRU))
+- Bepul darslik va eng zo'r onlayn ustozlar anchadan beri bor — ta'limdagi o'zgarish sun'iy intellektdan kelmaydi. Yetishmayotgani: **xohlatadiganlar, qiziqtiradiganlar**
+- Makarenko banditlardan muhandis, Suxomlinskiy aqli pastlardan a'lochi chiqargan — chunki xohish uyg'ota olgan
+- Xohish atrofdagilardan yuqadi (Rene Jirar — Mimesis): kuchli xohlayotganlar oldida yuring
+- Batafsil: [[Xohish va Mimesis]]
+
 ## Soatlar va natija: IELTS misoli
 
 - IELTS 6.0 uchun taxminan **1 000 soat** kerak
@@ -51,4 +60,4 @@ Umumiy kontekst: [[Ta'lim va O'rganish]] · [[Shaxsiy Rivojlanish]]
 
 ---
 
-*Qarang: [[Ta'lim va O'rganish]] · [[Ingliz Tili]] · [[Rasmiy Ta'lim Tanqidi]] · [[Kitob Tavsiyanomalar]] · [[Texnologiya va IT]]*
+*Qarang: [[Ta'lim va O'rganish]] · [[Ingliz Tili]] · [[Rasmiy Ta'lim Tanqidi]] · [[Kitob Tavsiyanomalar]] · [[Texnologiya va IT]] · [[Xohish va Mimesis]]*

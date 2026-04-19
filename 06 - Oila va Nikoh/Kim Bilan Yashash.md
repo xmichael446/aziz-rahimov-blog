@@ -50,6 +50,17 @@ Agar kimdur sizni kuchliroq qilmayotgan bo'lsa, ular sizni kuchsizroq qilmoqda. 
 - Aziz aka xristianlar, ateistlar bilan ishlab, soatlab suhbatlashib, o'z dini haqidagi ilmi oshdi
 - Turlicha fikrlovchilardan qochmang — birinchi bahsda yutqazasiz, lekin bilim qozonasiz
 ---
+## Mimesis: Xohish Yonimizdagilardan Yuqadi — 2026-yil 17-aprel
+
+Rene Jirarning **Mimesis** (mimetik xohish) nazariyasi: xohishlarimiz aslida o'zimizniki emas — atrofdagilardan nusxa olamiz. Yonimizdagi odam xohlayotgan narsani biz ham xohlay boshlaymiz.
+
+- Bir narsaga erishmoqchimisiz? Avval o'sha narsaga xohishni kuchaytiring
+- Xohishni kuchaytirmoqchimisiz? **Kuchli xohlayotganlar oldida yuring**
+- Bu "Sakkiz metr qoidasi" va "Energiya kelajakni belgilaydi" tezislarining ichki mexanizmi — hamroh odam nafaqat energiyangizni, balki **nimani xohlashingizni** ham belgilaydi
+
+Batafsil: [[Xohish va Mimesis]]
+
+---
 ## Odam Tanlash: G'oyaga Qarab — Post 220
 
 Aziz aka quyidagi mezonlar bo'yicha **tanlamaydi**:
@@ -70,4 +81,4 @@ Aziz aka quyidagilardan **qochadi**:
 
 ---
 
-Qarang: [[Muloqot San'ati]] | [[Shaxsiy Rivojlanish]] | [[Oila va Nikoh]]
+Qarang: [[Muloqot San'ati]] | [[Shaxsiy Rivojlanish]] | [[Oila va Nikoh]] | [[Xohish va Mimesis]]

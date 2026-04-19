@@ -20,10 +20,12 @@ Aziz akaning vaqt falsafasi — uning eng ko'p takrorlanadigan mavzularidan biri
 
 - [[Diqqat va Limitlar]] — diqqatni himoya qilish, bildirishnomalarni o'chirish, Appblock/Forest, kundalik yuritish, imkoniyat qiymati
 - [[Vaqt O'g'rilari va Asinxron Yashash]] — TV, befoyda suhbatlar, yangiliklar, Telegram hikoyalari + erta/kech yurish, tog' vs plyaj, kelajakdan qarz olish
+- [[Reja-Fakt Usuli]] — ertalab reja, kechqurun tahlil: ming yillik donolikka asoslangan ulgurish tizimi (Seneka, Hazrati Umar r.a)
 
 ## Bog'liq mavzular
 
 - [[Vaqtingning Qiymati]]
 - [[Limbik Kapitalizm]]
+- [[Reja-Fakt Usuli]]
 - [[Amaliy Maslahatlar va Vositalar]]
 - [[Aziz Rahimov Blog - MOC]]

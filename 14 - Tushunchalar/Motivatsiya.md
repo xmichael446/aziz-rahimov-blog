@@ -36,8 +36,15 @@ Aziz akaning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'
 ## Kitob
 Djeff Heydenning "The Motivation Myth" ("Motivatsiya Mifi") — Aziz aka tomonidan tavsiya etilgan (Post 116)
 
+## Motivatsiya vs Xohish (2026-yil 17-aprel)
+- Motivatsiya — harakatdan keyin keladi; **xohish** — harakatni boshlatuvchi kuch
+- "Natijaga qobiliyat yetmasligi to'siq emas. Xohish yetmasligi asosiy to'siq bo'ladi"
+- Makarenko banditlardan muhandis, Suxomlinskiy aqli pastlardan a'lochi chiqargan — chunki ularda xohish uyg'ota olgan
+- Xohish atrofdagilardan yuqadi (Rene Jirar — Mimesis)
+- Batafsil: [[Xohish va Mimesis]]
+
 ---
 
-Aloqador: [[Shaxsiy Rivojlanish]] | [[Intizom]] | [[Rezistans]] | [[Ilhomlantirivchi Hikoyalar]] | [[Kitob Tavsiyanomalar]]
+Aloqador: [[Shaxsiy Rivojlanish]] | [[Intizom]] | [[Rezistans]] | [[Xohish va Mimesis]] | [[Ilhomlantirivchi Hikoyalar]] | [[Kitob Tavsiyanomalar]]
 
 Tags:   

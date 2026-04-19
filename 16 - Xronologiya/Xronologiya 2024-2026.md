@@ -18,6 +18,8 @@ tags:
 - Postlar yanada falsafiy, o'ychanroq bo'lib boradi
 - O'qish, intizom, ichki xotirjamlik, amaliy donolikka urg'u davom etmoqda
 - Eksport sanasi: 2026-yil 6-aprel
+- **2026-yil 16-aprel**: "Ko'proq ishlarga ulgurish" — Seneka va Hazrati Umar (r.a) dan kelgan [[Reja-Fakt Usuli|reja-fakt usuli]]: ertalab reja, kechqurun tahlil. Yangi vositalar (SI, kitoblar, video) emas, ming yillik donolik muammoni yechadi
+- **2026-yil 17-aprel**: "Xohish yetishmaydigan zamon" — natijaga to'siq qobiliyat emas, **xohish**. Makarenko, Suxomlinskiy, fizik Devid Doytch dalillari. Xohish atrofdagilardan yuqadi — [[Xohish va Mimesis|Rene Jirarning mimesis nazariyasi]]. Amaliy xulosa: "Kuchli xohlayotganlar oldida yuring"
 
 ## Umumiy Tendensiyalar
 - Dastlabki postlar (2020): ko'proq amaliy, aniq maslahatlar, vositalar, ilovalar

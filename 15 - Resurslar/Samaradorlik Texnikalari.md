@@ -13,6 +13,7 @@ Amaliy samaradorlik usullari va qoidalari. Umumiy ko'rinish uchun [[Amaliy Masla
 - **"Hechnarsa" metodi**: 30 daqiqa taymer — faqat 2 tanlov: ish qilish yoki hech narsa qilmaslik (Post 125)
 - **21 kunlik qoida**: O'zingni majbur et 21 kun, odat shakllanadi (Post 116)
 - **Asinxron yashash**: Ommadan oldin yoki keyin bor — gavjumlikdan qoching (Post 229)
+- **[[Reja-Fakt Usuli|Reja-fakt]]**: Ertalab "Nima qilmoqchiman?" + kechqurun "Nimalar qildim?" + sabablar tahlili (2026-yil 16-aprel posti — Seneka, Hazrati Umar r.a)
 - Barcha telefon bildirishnomalarini o'chiring (Post 149)
 - Har kuni 20:00–21:00 oralig'ida internetni bloklang (Post 242)
 - Jismoniy faoliyat paytida podkast tinglang (Post 152)
@@ -46,4 +47,4 @@ Amaliy samaradorlik usullari va qoidalari. Umumiy ko'rinish uchun [[Amaliy Masla
 
 ---
 
-Bog'liq: [[Amaliy Maslahatlar va Vositalar]] | [[Foydali Ilovalar]] | [[Vaqt Boshqaruvi]] | [[Kundalik Yozish]] | [[Aziz Rahimov Blog - MOC]]
+Bog'liq: [[Amaliy Maslahatlar va Vositalar]] | [[Foydali Ilovalar]] | [[Vaqt Boshqaruvi]] | [[Kundalik Yozish]] | [[Reja-Fakt Usuli]] | [[Aziz Rahimov Blog - MOC]]
