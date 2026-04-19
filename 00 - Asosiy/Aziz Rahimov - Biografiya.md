@@ -25,12 +25,12 @@ tags:
 
 | Davr | Lavozim |
 |------|---------|
-| 2017–2020 | Merit Education — o'qituvchi, keyin menejer |
-| 2020–2023 | Merit School — direktor |
-| 2022–2023 | Iftixor — hammuassis (2023 yil mart oyida chiqdi) |
+| 2017–2020 | Merit Education — o'qituvchi, menejer |
+| 2020–2023 | Merit School — hammuassis, rahbar |
+| 2022–2023 | Iftixor, Bayankids — hammuassis (2023 yil mart oyida ketdi) |
 | 2023 aprel | Rahimov School — yangi loyiha |
 
-- Asosiy yo'nalish: O'qituvchi → Shifokor (qisqa) → Ta'lim tadbirkorligi
+- Asosiy yo'nalish: Shifokor (1 oy) → O'qituvchi → Ta'lim tadbirkorligi
 
 ---
 

@@ -39,14 +39,14 @@ Umumiy kontekst: [[Ta'lim va O'rganish]] · [[Shaxsiy Rivojlanish]]
 
 ## Bilim — tugamas resurs
 
-- Bilim — yagona **tugamas resurs**. Oltin, neft, gaz cheklidir (Post 611)
-- Eng muhim bilimlar og'zaki uzatiladi — ustoz-shogird uslubida. Kitoblar buni to'liq almashtira olmaydi (Post 642)
+- Bilim — yagona **tugamas resurs**. Tilla, neft, gaz tugaydigan resurslar (Post 611)
+- Eng kerakli, foydali ilmlar og'zaki o'tadi — ustoz bilan yonma-yon holda. Kitoblar, leksiyalar, videolar hech qachon og'zaki transferga yeta olmaydi (Post 642)
 
 ## IT va texnologiya sohasida o'rganish
 
 - Har bir kishi kamida 3 oylik IT kursi olishi kerak — dasturchi nima qilishini tushunish uchun (Post 258)
-- 90% odam haqiqatan harakat qilsa, dasturlashni o'rgana oladi
-- Avtomatlashtirish xavfi ostidagi kasblar: buxgalterlar, kassirlar, kutubxonachilar, bank xodimlari, operatorlar (Post 117)
+- Diqqatni bir joyga jamlab mehnat qilsa, odam 90% aholidan o'tib ketishi mumkin
+- Avtomatlashtirish xavfi ostidagi kasblar: haydovchilar, buxgalterlar, tozalik hodimlari, operatorlar, kassirlar, kutubxonachilar, bank hodimlari (Post 117)
 - Eskirib qolmaslik uchun: keng o'qi + ijodkorlikni rivojlantir (Post 117)
 
 ---

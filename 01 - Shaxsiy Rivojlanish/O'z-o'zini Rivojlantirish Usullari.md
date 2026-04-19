@@ -11,7 +11,7 @@ tags:
 
 ## Kundalik Yozish
 
-[[Kundalik Yozish]] — Aziz aka 2020 yilda 1700 dan ortiq yozuv yozgan. U ishlatadigan bo'limlar:
+[[Kundalik Yozish]] — Aziz aka 2020 yilda 1700 ta yozuv yozgan. U ishlatadigan bo'limlar:
 - Hayotiy ideallar
 - Xatolar
 - Boshqalardan olingan maslahatlar
@@ -25,7 +25,7 @@ Har kuni yozish fikrni aniqlashtirishga majbur qiladi va vaqt o'tishi bilan o'si
 
 ## Kitob O'qish
 
-Doimiy ravishda kitob o'qing — har bir muvaffaqiyatli insonning kitoblar bilan chuqur munosabati bor. Elon Musk o'z kiyimxonasida o'qiydi, Buffett vaqtining 80% ini o'qishga sarflaydi (Post 111). Kitoblar ixtiyoriy bezak emas — ular asosiy qurol.
+Doimiy ravishda kitob o'qing — har bir muvaffaqiyatli insonning kitoblar bilan chuqur munosabati bor. Elon Musk xonasiga kirvolib o'qiydi, Buffett vaqtining 80% ini kitob o'qishga sarflaydi (Post 111). Kitoblar ixtiyoriy bezak emas — ular asosiy qurol.
 
 ## "Bilmadim" — Kuchli So'z
 
@@ -37,7 +37,7 @@ Har kuni 30 daqiqani o'zingiz haqingizda o'ylashga ajrating — xohishlaringizni
 
 ## Yolg'izlik San'ati
 
-Har kuni o'zingiz bilan yolg'iz qoling. Telefonni uyda qoldiring. Osmonga qarang. Hech narsa qilmaslik san'atini egallang (Post 252). Sukunat — aniqlik tug'iladigan joy.
+Har kuni o'zingiz bilan yolg'iz qoling. Hech narsa qilmaslik san'atini egallang (Post 252). Sukunat — aniqlik tug'iladigan joy.
 
 ## 21 Kunlik Qoida
 

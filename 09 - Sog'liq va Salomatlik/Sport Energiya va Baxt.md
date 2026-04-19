@@ -16,12 +16,12 @@ Tegishli ota nota: [[Sog'liq va Salomatlik]]
 
 - 1 soat mashq umrga 3.5 soat qo'shadi = investitsiyadan 2.5x qaytim
 - Sportchilar odatda baxtliroq — sport depressiyaga, oilaviy hayotga va intizomga yordam beradi
-- Warren Buffett 80 yoshda ham dunyoning eng yaxshi investori edi
+- Warren Buffett 80 yoshda dunyoning eng boy odami bo'ldi
 
 ## Energiya — Post 524
 
-- "Energiya yo'q" degan shikoyat: 75 yoshli dehqon hech qachon energiya haqida shikoyat qilmaydi
-- Energiya kortizoldan (stress gormoni) keladi, u quyosh nurida oshadi
+- "Energiya yo'q" degan shikoyat: 75 yoshli qo'shni 20 yildan beri quyosh chiqishidan oldin dalaga chiqib ketadi
+- Energiya kortizol gormonidan keladi, u quyosh nurida ajralishi boshlaydi
 - Tashqariga chiq, yur, bomdod namozini o'qi, ekranlarni osmon tomashasiga almashtir
 
 ## Stress va Ruhiy Salomatlik — Post 16, 121

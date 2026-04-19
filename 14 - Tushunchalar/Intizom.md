@@ -8,7 +8,7 @@ tags:
 
 Aziz Rahimovning fikricha, eng muhim sifat:
 
-- "Insonda bitta sifat borki agar u shu sifatta eга bo'lsa o'z o'zidan kolganlariga ham erishadi. Bu sifat – Intizom (Distsiplina)" (Post 38)
+- "Insonda bitta sifat borki agar u shu sifatta ega bo'lsa o'z o'zidan qolganlariga ham erishadi. Bu sifat – Intizom (Distsiplina)" (Post 38)
 - Intizom — har kuni uyg'onib, kichik ishlarni muntazam bajara olish qobiliyati
 - Intizomli odamlarning natijalari kasbini bilmasangiz ham ko'rinib turadi
 

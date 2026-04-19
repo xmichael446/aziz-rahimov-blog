@@ -14,7 +14,7 @@ Qarang: [[Merit Maktabi]] | [[Rahimov Maktabi]] | [[Aziz Rahimov - Biografiya]] 
 
 ## Nima Bu?
 
-Merit Education — Aziz Rahimov hammuassis bo'lgan ingliz tili o'quv markazi. Keyinchalik bu tajriba asosida Merit School (xususiy maktab) ochildi.
+Merit Education — Aziz Rahimov o'qituvchi va menejer bo'lib ishlagan ingliz tili o'quv markazi. Keyinchalik bu tajriba asosida Merit School (xususiy maktab) ochildi.
 
 **Falsafa:** Ingliz va rus tillarini qo'shimcha sifatida o'rgatuvchi, asosan sifatli o'zbek tilida ta'lim.
 
@@ -33,7 +33,7 @@ Merit School quyidagi muammolarga yechim sifatida tashkil etildi:
 
 1. Davlat maktablarida ta'lim sifati past
 2. O'zbek tilidagi xususiy maktablar juda kam
-3. O'zbek maktablarida rus/ingliz tili yo'q
+3. O'zbek maktablarida rus/ingliz tili yaxshi o'qitilmaydi
 4. Sifatli xususiy maktablar juda qimmat
 5. Ota-onalar maktab davomida farzandlarini kuzata olmaydi
 6. Xususiy maktablarda transport muammolari
@@ -75,7 +75,7 @@ O'zbekiston uchun bu narx sifat/narx nisbatini maqsadli ushlab turish edi.
 
 ## Grant Dasturi — 2020 yil dekabr
 
-**12 nafar o'quvchiga** 2 yillik bepul ingliz tili ta'limi granti berildi.
+**12 nafar insonga** 2 yillik bepul ingliz tili ta'limi granti berildi.
 
 **Grant g'oliblari:**
 - Nodira Romanova
@@ -87,7 +87,7 @@ O'zbekiston uchun bu narx sifat/narx nisbatini maqsadli ushlab turish edi.
 
 ## O'zbekiston Konteksti
 
-- O'zbekistonda **142 ta xususiy maktab** mavjud
+- Toshkentda **142 ta xususiy maktab** mavjud
 - Ko'pchilik **rus tilida** o'qitadi
 - Merit — o'zbek tilida o'qituvchi **kam sonli maktablardan biri**
 - Joylashuv: Do'stlik/Shahriston metro yaqini, Yunusobod tumani (~2020 yildan)

@@ -21,10 +21,9 @@ Amaliy samaradorlik usullari va qoidalari. Umumiy ko'rinish uchun [[Amaliy Masla
 ## Moliyaviy Qoidalar
 
 - Har qanday xarid oldidan soatlik ish haqingizni hisoblang — [[Vaqtingning Qiymati]]ga qarang
-- 2x qulay sotib ololmasang — 1x ham olma (Post 202)
+- 2x sotib ololmasang — 1x ham olma (Post 202)
 - Muddatli to'lov faqat: ishlab chiqarish jihozlari, uy, birinchi mashina uchun (Post 156)
-- Ikkinchi qo'l narsalarni uyatsiz xarid qiling (Post 156)
-
+- Ikkinchi qo'l narsalarni uyalmasdan xarid qiling (Post 156)
 ## O'qish Texnikalari
 
 - Qiyin klassikalar emas — qiziqarli mavzulardan boshlang (Post 111)

@@ -36,8 +36,8 @@ Umumiy kontekst: [[Biznes va Tadbirkorlik]] · [[Moliyaviy Savodxonlik]]
 
 ## Ilhomlantirivchi misollar
 
-- Rosa Blumkin: Rossiyada kambag'al oilada tug'ilgan, ingliz tilisiz AQShga ko'chib o'tgan, $500 bilan mebel do'koni ochgan, 50 yoshdan keyin yiliga $100M daromad (Post 85) — batafsil: [[Ilhomlantirivchi Hikoyalar]]
-- Wayne Huinzenga: Axlat mashinasi haydovchisidan Waste Management ($15 mlrd kompaniya) egasiga (Post 265)
+- Rosa Blumkin: Kambag'al oilada tug'ilgan, ingliz tilisiz AQShga noqonuniy yo'llar bilan qochib kelgan, $500 bilan ishlatilgan mebellar do'koni ochgan, 50 yildan so'ng yiliga $100M foyda (Post 85) — batafsil: [[Ilhomlantirivchi Hikoyalar]]
+- Wayne Huinzenga: Axlat mashinasi haydovchisining o'g'lidan Waste Management ($15 mlrd kompaniya) egasiga (Post 265)
 - Nik Xuber: $1 500 ga eski furgon sotib olib, 17 shahar bo'ylab "Storage Squad" tarmog'ini qurgan (Post 265)
 
 ---

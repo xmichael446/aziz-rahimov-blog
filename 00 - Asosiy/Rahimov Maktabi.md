@@ -48,7 +48,7 @@ Maktab ta'siri haqida ota-onalar so'zlari:
 
 ### Raqamlar
 
-- O'zbekistonda: **142 ta xususiy maktab**
+- Toshkentda: **142 ta xususiy maktab**
 - O'zbek tilida o'qituvchilar: taxminan **faqat 3 ta**
 
 ### Ota-Onalarning Noto'g'ri Ustunligi

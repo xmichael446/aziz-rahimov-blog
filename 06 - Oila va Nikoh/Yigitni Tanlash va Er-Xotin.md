@@ -16,10 +16,10 @@ tags:
 Hamma yaxshi fazilatlarning ildizi — **intizom**. Intizomli yigit boshqa kerakli sifatlarni ham o'zida shakllantira oladi.
 
 **Intizomning belgilari:**
-- O'z sohasi ustasi
-- Quronning bir qismini yod biladi
-- Chet til biladi
-- Qiyin vazifalarni bajargan
+- O'z ishining o'taketgan ustasi
+- Qur'onning qanchadur qismini yodlagan (yoki to'liq)
+- Chet tilini biladi (ayniqsa ingliz va arab tillari)
+- Qisqa muddatda muvaffaqiyatli loyihani amalga oshirgan
 - Ko'p kitob o'qigan
 
 ### Ahamiyat Bermasa Bo'ladiganlar
@@ -37,19 +37,19 @@ Ikki yo'l:
 1. **Talablaringizni pasaytiring** — kam samarali
 2. **O'zingizni rivojlantiring** — taqvo, adab, bilim orqali; bu ustuvorroq
 
-Uchinchi yo'l (eng kam samarali): to'ylarga borib so'rash.
+Uchinchi yo'l (eng kam samarali): juda ko'p qizlarga sovchilikka borish va uchrashuvlarga chiqib tashlash.
 
 ## Er-Xotin Munosabatlari
 
 ### Xotin erning muvaffaqiyatini belgilaydimi? (Post 140)
 
-Xotinning ta'siri bor — lekin u **±5 ball** atrofida. Erning muvaffaqiyati asosan **ichki motivatsiya**siga bog'liq.
+Xotinning ta'siri bor — lekin u **plus-minus o'n besh so'm** atrofida. Erning muvaffaqiyati asosan **ichki motivatsiya**siga bog'liq.
 
-> Muvaffaqiyatsizlikni xotinga to'nkash — dangasalik va mas'uliyatsizlik.
+> Barcha muvaffaqiyatsizliklarda ayolini ayblash — rizq Allohdan kelishiga ishonmaslik va dangasalikning belgisi.
 
 ### "Suyangan Tog'" (Post 82)
 
-Lider ruhli ayol lider ruhli erkakka muhtoj. Ikkala tomonning ham mustahkam ichki o'zagi bo'lishi kerak — bir-birini yiqitmay, tayanchga aylanishi uchun.
+Muvaffaqiyatli yigitga turmushga chiqishni istaydigan qiz — erini suyanadigan tog' sifatida ko'radi. Lekin bunday yigit erkaliklarni ko'tarmasligi, qattiqqo'l bo'lishi mumkin. Katta maqsadlar qo'ygan insonga itoat qilishni ham o'rganish kerak bo'ladi.
 
 ## Butun Umrlik Sevgi Siri (Post 253)
 
@@ -57,12 +57,13 @@ Uzoq va baxtli nikohning siri — **shaxsiy rivojlanishni hech qachon to'xtatmas
 
 Rivojlanish turlari:
 - Axloq va odob
-- Quron o'rganish
+- Qur'on yodlash va amal qilish
 - Chet tillar
 - Yangi hobblar
-- Konferensiyalar va kitoblar
+- Konferensiya va seminarlarga qatnashish
+- Kitob o'qish
 
-> Ikki rivojlanayotgan inson bir-birini doimo kashf etaveradi.
+> Doimo o'sib o'rganuvchi inson o'z juftiga, jamoa a'zolariga, do'stlariga qiziq bo'lib qolaveradi.
 
 ---
 

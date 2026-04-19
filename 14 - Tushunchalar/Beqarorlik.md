@@ -27,7 +27,7 @@ Beqarorlik insonning 10 ta yaxshi sifatini barbod qiladi. Odam aqlli, jozibali v
 
 ## Kuchli Prinsiplar
 - Agar kuchli prinsiplaring bo'lsa va ularga qat'iy amal qilsang, odamlar SENGA moslashadi (Post 68)
-- Aziz akaning o'z prinsiplari: Namozdan keyin telefonga qaramaslik, salomsiz murojaatlarga javob bermaslik, niqobsiz yurganlardan uzoq turish
+- Aziz akaning o'z prinsiplari: Shom vaqtidan keyin vaqtini oilasiga bag'ishlash, salom bilan boshlanmagan xatlarga javob bermaslik, maska taqmaganlardan 2 metr masofa saqlash
 - Ish boshida oxirini hisoblamaslik falokatga olib keladi (Post 212 — auksion analogiyasi)
 
 ## Aziz akaning Iqrori

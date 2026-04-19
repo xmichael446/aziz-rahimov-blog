@@ -6,7 +6,7 @@ tags:
 
 # Vaqt Boshqaruvi
 
-Aziz akaning vaqt falsafasi — uning eng ko'p takrorlanadigan mavzularidan biri. Vaqt sarflanmaydi — u konvertatsiya qilinadi: arzon (ko'ngil ochar) yoki qimmatli (bilim, pul, biznes) narsaga (Post 612).
+Aziz akaning vaqt falsafasi — uning eng ko'p takrorlanadigan mavzularidan biri. Vaqt shunchaki sarf bo'lmaydi — u konvertatsiya bo'ladi: arzon dofaminga (tarmoq, o'yin, seriallar) yoki qimmatli (ilm, pul) narsaga (Post 612).
 
 ## Asosiy tushunchalar
 

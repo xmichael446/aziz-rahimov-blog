@@ -18,7 +18,7 @@ Aziz akaning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'
 1. O'zingizni 21 kun majbur qiling — motivatsiya natijadan kelib chiqadi (Post 116)
 2. Motivatsiyani kutib o'tirmang — avval boshlang
 3. Kundalik odatlarni kuzatib borish uchun Loop ilovasidan foydalaning (Post 72)
-4. Kundalik odatlar yarating: 5 bet o'qing, 1 ta foydali video ko'ring, 500 metr yugurmoq, 100 marta otjimaniya qilmoq
+4. Kundalik odatlar yarating: 5 bet kitob o'qish, 1 ta foydali videokurs ko'rish, 500 metr yugurish, 100 ta istig'for aytish va hakazo
 5. Shayx Muhammad Sodiq Muhammad Yusuf kayfiyatiga qaramay, har yili 10 tadan kitob yozgan
 
 ## Dangasalik — Post 203
@@ -34,7 +34,7 @@ Aziz akaning asosiy fikri: motivatsiya — bu afsona. Harakat motivatsiyani tug'
 - "Mening maqsadim: sizni har kuni biroz aqlliroq qilish" — Aziz aka (Post 157)
 
 ## Kitob
-Jeff Heydenning "The Motivation Myth" ("Motivatsiya Mifi") — Aziz aka tomonidan tavsiya etilgan (Post 116)
+Djeff Heydenning "The Motivation Myth" ("Motivatsiya Mifi") — Aziz aka tomonidan tavsiya etilgan (Post 116)
 
 ---
 

@@ -17,8 +17,8 @@ Tegishli ota nota: [[Ilhomlantirivchi Hikoyalar]]
 - Rossiyada katta qashshoqlikda tug'ilgan
 - 23 yoshida ingliz tili va ta'limsiz AQShga ko'chib o'tdi
 - 1937: Mebelь do'konini (Nebraska Furniture Mart) $500 bilan boshladi
-- 50+ yoshida: yiliga $100 million foyda
-- 103 yoshgacha o'zi boshqargan
+- 50 yildan so'ng: yiliga $100 million foyda
+- 100 yoshgacha o'zi boshqargan
 - Raqiblar uni narxni pastlatib sotishda ayblagan — sudda foydali ekanini isbotlagan
 - Warren Buffett oxir-oqibat kompaniyani sotib olgan
 

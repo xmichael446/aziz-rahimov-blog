@@ -22,12 +22,12 @@ Kanalning dastlabki postlari. COVID-19 karantini davrida boshlangan — bo'sh va
 - **Post 16 (17 aprel):** Stress va [[Ruhiy Salomatlik va Voyagalik]]. Bir kunda yasha. @Nassim Taleb "Qora Oqqush"
 - **Post 17 (23 aprel):** Ramazon lifehacklari — Alarmy ilovasi, Pomodoro taymer, Newpipe
 - **Post 18 (27 aprel):** Numon Ali Xon hikoyasi — YouTube'da Qur'on o'qituvchisiga aylangan kompyuter dasturchisi
+- **Post 19 (28 aprel):** Taymerli 5 bosqichli ma'naviy mashq
 
 ---
 
 ## May 2020
 
-- **Post 19 (28 aprel):** Taymerli 5 bosqichli ma'naviy mashq
 - **Post 21 (2 may):** Namoz paytida telefon jim rejimida
 - **Post 24 (8 may):** Elon Musk rahbarlik uslubi — detallarga e'tibor, bevosita ishtirok
 - **Post 25 (10 may):** Qur'on tilovati ilovalari — Tarteel.io

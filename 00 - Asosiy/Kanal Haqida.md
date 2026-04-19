@@ -15,7 +15,7 @@ tags:
 ## Kanal Maqsadi (Post 162 dan)
 
 1. Yozma nutqni rivojlantirish
-2. Kelajakda tarmoq qurishga yordam beradigan aqlli, faol yoshlar auditoriyasini shakllantirish
+2. O'z ustida ishlashni xohlaydigan, aqlli, harakatchan yoshlardan tashkil topgan auditoriyani shakllantirish
 
 ---
 
@@ -56,7 +56,7 @@ Instagram/Facebook kabi platformalarda algoritmlar kontent yetkazilishini chekla
 
 ## O'sish Tarixi
 
-- 1-oy: 2 ta obunachilar
+- 1-oy: faqat o'zi (1 ta obunachi)
 - 4-oy: 80 ta obunachilar
 - 7-oy (2020 yil oktyabr): mashhur postlar paydo bo'ldi
 - 2021 yil yanvar: Post 200

@@ -15,8 +15,8 @@ Umumiy kontekst: [[Ta'lim va O'rganish]] · [[Mustaqil O'rganish]]
 
 ## Nima uchun ingliz tili muhim: statistika
 
-- YouTube kontentining **95%**, kitoblarning **90%**, ilmiy jurnallarning **85%**, top universitetlar darslarining **75%** ingliz tilida (Post 107)
-- Ingliz tilida qidiruv natijasi rus yoki o'zbek tiliga nisbatan 2–60 soniyaga tezroq — bu umr davomida katta farq qiladi
+- YouTube kontentining **95%**, kitoblarning **90%**, ilmiy izlanishlarning **85%**, top universitetlarning **75%** ingliz tilida (Post 107)
+- Ingliz tilida biror narsani bilish internet tezligiga qarab 2–60 sek vaqt oladi — rus yoki o'zbek tilida esa ancha ko'proq
 - "Rus tilini bilaman-ku" — rus tili sizni orqada qoldiradi (Post 107)
 
 ## Ingliz tili + matematika kombinatsiyasi

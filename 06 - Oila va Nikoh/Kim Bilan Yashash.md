@@ -14,16 +14,16 @@ Qarang: [[Ijtimoiy Munosabatlar]] | [[Muloqot San'ati]] | [[Shaxsiy Rivojlanish]
 ## Energiya Kelajakni Belgilaydi — Post 169
 
 - Atrofingizda bo'lgan odamlar sizning energiyangizni belgilaydi
-- 5 yildan keyin atrofingizda bo'lganlar sizning karyera va hayot savollaringizni hal qilgan bo'ladi
-- Samarali odamning yonida bo'lish = 15% ko'proq mahsuldorlik
-- Zaharli odamning yonida bo'lish = 30% kam mahsuldorlik
+- 5 yildan keyin atrofingizda bo'lganlar sizning kelajagingizni hal qilgan bo'ladi
+- Energiyaga to'la insonlar bilan bo'lsangiz, sizda ham energiya paydo bo'ladi
+- G'iybatchilar bilan o'tirsangiz, sizni ham tortib ketadi
 
 ## Sakkiz Metr Qoidasi — Post 643
 
-Aziz akaning kuzatishiga ko'ra, inson atrofidagi odamlar uning samaradorligiga bevosita ta'sir qiladi:
+Tadqiqotga ko'ra, inson atrofidagi odamlar uning samaradorligiga bevosita ta'sir qiladi:
 
-- Samarali odam yaqinida: **+15%** mahsuldorlik
-- Zaharli odam yaqinida: **−30%** mahsuldorlik
+- Ko'p ish qiladigan odam yaqinida: **+15%** ko'proq ish qilish
+- Takasaltang odam yaqinida: **−30%** kamroq ish bitirish
 
 Bu nisbat "Sakkiz metr qoidasi" deb ataladi — chunki taxminan 8 metrlik masofa ichidagi odamlar sizning holatingizdagi sezilarli o'zgarishni yuzaga keltiradi.
 
@@ -37,40 +37,33 @@ Bu nisbat "Sakkiz metr qoidasi" deb ataladi — chunki taxminan 8 metrlik masofa
 
 Quyidagi turdagi do'stlarni hayotingizdan chiqaring:
 
-- Pessimistlar
-- Tartibsiz yashovchilar
-- Maqsadsiz odamlar
+- Pessimist do'stlar
+- Tartib va rejasiz yashovchilar
+- Bemaqsad odamlar
 
-Ular sizning energiyangizni so'rib oladi va oldinga borishingizga xalaqit beradi.
+Agar kimdur sizni kuchliroq qilmayotgan bo'lsa, ular sizni kuchsizroq qilmoqda. Yoki ulardan qochasiz yoki hozirgi holatingizda qolaverasiz.
 
 ---
-
 ## Fikr Almashish — Post 132
-
 - "Fikringizga qo'shilmayman" — hayotdagi eng katta saboqlar kelgan joy
 - Har xil fikrlaydigan odamlar bilan vaqt o'tkazing
-- Aziz aka xristianlar, ateistlar bilan ishladi va teologiyani chuqurroq tushundi
+- Aziz aka xristianlar, ateistlar bilan ishlab, soatlab suhbatlashib, o'z dini haqidagi ilmi oshdi
 - Turlicha fikrlovchilardan qochmang — birinchi bahsda yutqazasiz, lekin bilim qozonasiz
-
 ---
-
 ## Odam Tanlash: G'oyaga Qarab — Post 220
 
 Aziz aka quyidagi mezonlar bo'yicha **tanlamaydi**:
-
 - Tug'ilgan joy
 - Millat
 - Jins
-- Tashqi ko'rinish
-- Din
-- Boylik
+- Tashqi ko'rinish, rang
+- Soqoli bor-yo'qligi, hijobli-hijobsiz ekanligi
+- Qancha pul topishi, qancha foyda bera olishi
 
 Aziz aka quyidagi mezon bo'yicha **tanlaydi**:
-
 - **G'oyalar** — chuqur, dalilga asoslangan fikrlar uning vaqtini oladi
 
 Aziz aka quyidagilardan **qochadi**:
-
 - Sayoz va o'ylamasdan gapiruvchilar
 - Nafrat tarqatuvchilar
 - G'iybat bilan shug'ullanuvchilar
